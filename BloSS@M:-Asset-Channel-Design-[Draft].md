@@ -1,6 +1,6 @@
-# BloSS🌺M Asset Channel
+# BloSS@M Asset Management Channel (the business channel)
 
-This is building on what we did for [ATO process](https://github.com/usnistgov/blossom-oscal/tree/feature-ato-process/docs/ato).
+This is building on the [ATO process](https://github.com/usnistgov/blossom-oscal/tree/feature-ato-process/docs/ato).
 
 For each step:
 - Note any action that should cause a transaction.
