@@ -3,6 +3,8 @@ Welcome to the blossom-nist-member wiki!
 ## Conceptual Project Information 
 
 * [BloSS🌺M Conceptual and Technical Vision](https://github.com/usnistgov/blossom-nist-member/wiki/A-Federal-Blockchain%E2%80%90based-Secure-Software-Assets-Management-(BloSS%F0%9F%8C%BAM)-Solution)
+* [Authorization Chaincode API Documentation Draft](https://github.com/usnistgov/blossom-nist-member/wiki/BLOSS@M--%E2%80%90-Authorization-Chaincode-Functions)
+
 
 
 
