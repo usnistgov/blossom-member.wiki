@@ -1,4 +1,4 @@
-# Blossom Asset Channel
+# BloSS🌺M Asset Channel
 
 This is building on what we did for [ATO process](https://github.com/usnistgov/blossom-oscal/tree/feature-ato-process/docs/ato).
 
