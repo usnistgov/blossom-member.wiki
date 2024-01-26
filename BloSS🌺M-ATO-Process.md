@@ -1,4 +1,4 @@
-# BLOSS@M ATO Process (Discussion Minutes)
+# BloSS🌺M ATO Process (Discussion Minutes)
 
 ## What we want
 
