@@ -1,10 +1,9 @@
-Welcome to the blossom-nist-member wiki!
-
-## BloSS@M Work Planning 
+# BloSS@M Project Planning 
 
 ### 2024:
 * [BloSS@M Planned Work [Draft]](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS@M-Planned-Work-%E2%80%90-2024-%5BDraft%5D)
 
+# BloSS@M Technical Resources 
 
 ## Conceptual and Design Information 
 
