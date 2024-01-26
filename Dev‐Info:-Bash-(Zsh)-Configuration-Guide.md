@@ -1,6 +1,6 @@
 ## Reference Information
-### To avoid potential pitfalls configuring and setting environment during Bash (and/or ZSH) 
-### Helpful for configuring/debugging NVM/NPM, Terraform, and other path/environment-sensitive CLI tools
+
+Helpful for configuring/debugging NVM/NPM, Terraform, and other path/environment-sensitive CLI tools. To avoid potential pitfalls configuring and setting environment during Bash (and/or ZSH) on OS or Terminal process startup.  
 
 #### Startup Order is described in
 * [Linux forums](https://www.baeldung.com/linux/bashrc-vs-bash-profile-vs-profile)
