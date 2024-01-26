@@ -3,7 +3,7 @@ Welcome to the blossom-nist-member wiki!
 ## Conceptual and Design Information 
 * [BloSS🌺M Planned Work ‐ 2024 [Draft]](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS%F0%9F%8C%BAM-Planned-Work-%E2%80%90-2024-%5BDraft%5D)
 * [BloSS🌺M Conceptual and Technical Vision](https://github.com/usnistgov/blossom-nist-member/wiki/A-Federal-Blockchain%E2%80%90based-Secure-Software-Assets-Management-(BloSS%F0%9F%8C%BAM)-Solution)
-* [BloSS🌺M Authorization Channel Chaincode API [Draft]](https://github.com/usnistgov/blossom-nist-member/wiki/BLOSS@M--%E2%80%90-Authorization-Chaincode-Functions)
+* [BloSS🌺M Authorization Channel Chaincode API [Draft]](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS%F0%9F%8C%BAM--%E2%80%90-Authorization-Chaincode-Functions)
 * [BloSS🌺M Asset Channel Chaincode Design [Draft]](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS%F0%9F%8C%BAM:-Asset-Channel-Initial-Design)
 * [BloSS🌺M ATO Process Initial Requirements [Draft]](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS%F0%9F%8C%BAM-ATO-Process)
 
