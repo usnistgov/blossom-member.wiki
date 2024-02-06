@@ -23,3 +23,7 @@ Before ATO can be demonstrated fully:
         - Control set in OSCAL
         - SSP in OSCAL
         - AP/AR/POAM reported in OSCAL (can be scripted on our side?)
+- BloSS🌺M Blockchain Localized testing [optional goal: Improve model stability]
+    - Configure docker/rancher container with Fabric 2.2 (All local to developer's machine)
+    - Connect the Blockchain API to the container
+    - Exercise the API methods against container
