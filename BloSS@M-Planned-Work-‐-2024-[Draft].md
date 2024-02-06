@@ -40,21 +40,22 @@ dateFormat  YYYY-MM-DD
 title BloSS🌺M 2024 Preliminary Plans
 
 section UI/UX Interfaces
-    Design Admin-Dash UI/UX         :in-progress    uix1,    2024-01-01, 2024-02-18
-    Dashboard Multi-Channel         :crit           uix2,    after uix1, 2w
+    Design Admin-Dash UI/UX         :in-progress        uix1,    2024-01-01, 2024-02-18
+    Dashboard Multi-Channel         :crit               uix2,    after uix1, 2w
 
 section Lambda Interfaces
-    Extend Admin-UI Lambda          :               li1,     after uix2, 2w
-    Extend API Dash Lambd           :               li2,     after li1,  2w
+    Extend Admin-UI Lambda          :                   li1,     after uix2, 2w
+    Extend API Dash Lambd           :                   li2,     after li1,  2w
 
 section Automated AWS Deployment
     Adjust Terraform Configuration  :active             aad1,   2024-02-12, 2w
 
 section Technical Documentation
     Blockchain Deployment Notes     : active            td1,    2024-02-06, 2024-03-01
-    IaC Deployment WiKi             : done              td2,    2024-01-18, 1w
+    IaC Deployment WiKi             :                   td2,    2024-02-18, 1w
 
 section General Documentation
+    BloSS🌺M Project WiKi           : done              gd0,    2024-01-18, 1w
     2023 Deployment Notes           : active            gd1,    2024-2-6, 1w
 
 ```
