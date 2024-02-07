@@ -30,7 +30,52 @@ Before ATO can be demonstrated fully:
     - Connect the Blockchain API to the container
     - Exercise the API methods against container
 
+<style>
+.grid .tick {
+  stroke: lightgrey;
+  opacity: 0.3;
+  shape-rendering: crispEdges;
+}
+.grid path {
+  stroke-width: 0;
+}
 
+#tag {
+  color: white;
+  background: #fa283d;
+  width: 150px;
+  position: absolute;
+  display: none;
+  padding: 3px 6px;
+  margin-left: -80px;
+  font-size: 11px;
+}
+
+#tag:before {
+  border: solid transparent;
+  content: ' ';
+  height: 0;
+  left: 50%;
+  margin-left: -5px;
+  position: absolute;
+  width: 0;
+  border-width: 10px;
+  border-bottom-color: #fa283d;
+  top: -20px;
+}
+.taskText {
+  fill: pink;
+  text-anchor: middle;
+}
+.taskTextOutsideRight {
+  fill: black;
+  text-anchor: start;
+}
+.taskTextOutsideLeft {
+  fill: black;
+  text-anchor: end;
+}
+</style>
 
 ```mermaid
 
@@ -40,7 +85,7 @@ dateFormat  YYYY-MM-DD
 title BloSS🌺M 2024 Preliminary Plans
 
 section UI/UX Interfaces
-    Design Admin-Dash UI/UX         :in-progress        uix1,    2024-01-01, 2024-02-18
+    Design Admin-Dash UI/UX         :in-progress        uix1,    2024-01-01, 2024-02-18 
     Dashboard Multi-Channel         :crit               uix2,    after uix1, 2w
 
 section Lambda Interfaces
