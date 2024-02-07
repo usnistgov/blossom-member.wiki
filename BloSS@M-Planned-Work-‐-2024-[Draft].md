@@ -32,7 +32,7 @@ Before ATO can be demonstrated fully:
 
 <style>
 .grid .tick {
-  stroke: lightgrey;
+  stroke: green;
   opacity: 0.3;
   shape-rendering: crispEdges;
 }
