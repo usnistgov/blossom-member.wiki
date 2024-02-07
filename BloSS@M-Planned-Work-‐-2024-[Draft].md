@@ -64,7 +64,7 @@ Before ATO can be demonstrated fully:
   top: -20px;
 }
 .taskText {
-  fill: babyblue;
+  fill: purple;
   text-anchor: middle;
 }
 .taskTextOutsideRight {
