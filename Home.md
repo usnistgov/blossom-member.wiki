@@ -13,7 +13,7 @@
   [BloSS@M Conceptual and Technical Vision](https://github.com/usnistgov/blossom-nist-member/wiki/A-Federal-Blockchain%E2%80%90based-Secure-Software-Assets-Management-(BloSS%F0%9F%8C%BAM)-Solution)
 
 ### A.2 ATO Processes (operational)  
-  [BloSS@M ATO Process Initial Requirements](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS@M-ATO-Process)  
+  [BloSS@M ATO Process: Requirements & ATO Process](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS@M-ATO-Process)  
   [BloSS@M Authorization (ATO) Channel Chaincode API](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS@M--%E2%80%90-Authorization-Chaincode-Functions)
 
 ### A.3 Asset Management Processes (business)
