@@ -17,7 +17,7 @@
   [BloSS@M Authorization (ATO) Channel Chaincode API [Draft]](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS@M--%E2%80%90-Authorization-Chaincode-Functions)
 
 ### A.3 Asset Management Processes (business)
-  [BloSS@M Asset Management (business) Channel Chaincode Design](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS@M:-Asset-Channel-Design)
+  [BloSS@M Assets Management Process](https://github.com/usnistgov/blossom-nist-member/wiki/BloSS@M:-Asset-Channel-Design)
 
 
 ## B. Developers' Resources
