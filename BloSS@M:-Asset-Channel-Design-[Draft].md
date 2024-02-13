@@ -50,8 +50,7 @@ For each step:
 ### Using licenses
 
 - (RO:SA   ) Receives licenses.
-- (RO:SA   ) Install application.
-- (SYS     ) Primary SWID tag generated. [*Record*]
+- (RO      ) Install application and Primary SWID tag generated.
 - (RO:TPOC ) Enter SWID tag. [*Record*]
 
 ### Returning licenses
