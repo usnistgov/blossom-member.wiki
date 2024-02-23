@@ -26,11 +26,6 @@ For each step:
 ## Steps 
 - (ORG:ROLE) Action [Transaction] [Notification]
 
-
-### Considerations
-
-- Could SO be allowed to add ACQ, TPOC for the org?
-
 ### Setting up Licenses
 
 - (SP:SO   ) Add pools of licenses. (amounts) [*Record*]
@@ -38,10 +33,7 @@ For each step:
 
 ### Obtaining licenses
 
-- (RO:SO|AO) Adds ACQ user. (or may add during ATO?)
-- (RO:ACQ  ) Submit request to access catalog.
-- (SYS     ) Allows access based on ATO approval.
-- (RO:ACQ  ) Enter TPOC information. [*Record*] [*Notify:TPOC*]
+- (RO:ACQ  ) Access license catalog assuming AUTHORIZED ATO status.
 - (RO:TPOC ) Search for and select software to lease.
 - (RO:TPOC ) Initiate request for license. [*Record*] [*Notify:ACQ*]
 - (RO:ACQ  ) Approve lease, purchase order. [*Record*] [*Notify:TPOC*]
@@ -60,7 +52,7 @@ For each step:
 - (SP:SYS  ) Audit licenses.
 
 ### Lease term ends
-
+- (SYS     ) On any request, check if the requesting Org has any outstanding licenses, prevent chiancode invocation until expired licenses are returned.
 - (SYS     ) Advise deadline to renew or release. [*Notify:TPOC&SA*]
 - NORMAL COURSE (Uninstall): 
     - (SA  ) Uninstall software.
