@@ -13,89 +13,109 @@ For each step:
 
 1. Requesting Organization (RO) - Needs license(s)
 2. Service Provider (SP) - Agency that purchased the leased licenses
-3. Federation (F) - All Organizations
+3. Implicit Private Data Collection (IPDC) - The private data collection each organization has by default
 
 ## Actors for Organizations
 
-1. Acquisition Officer (ACQ) - Submit and Approve
+1. Acquisition Officer (ACQ) 
 2. Technical Point of Contact (TPOC)
-3. System Administrator (SA)
-4. System Owner (SO)
-5. Blossom System (SYS)
+3. System Owner (SO)
 
 ## Steps 
-- (ORG:ROLE) Action [Transaction] [Notification]
+- (ORG:ROLE) Action [Function]
 
 ### Setting up Licenses
-
-- (SP:SO   ) Add pools of licenses. (amounts) [*Record*]
-- (SP:SO   ) Set start and end dates. [*Record*]
-
-### Obtaining licenses
-
-- (RO:ACQ  ) Access license catalog assuming AUTHORIZED ATO status.
-- (RO:TPOC ) Search for and select software to lease.
-- (RO:TPOC ) Initiate request for license. [*Record*] [*Notify:ACQ*]
-- (RO:ACQ  ) Approve lease, purchase order. [*Record*] [*Notify:TPOC*]
-- (SYS     ) Allocate the license(s). [*Notify:TPOC&SA*]
-
-### Using licenses
-
-- (RO:SA   ) Receives licenses.
-- (RO      ) Install application and Primary SWID tag generated.
-- (RO:TPOC ) Enter SWID tag. [*Record*]
-
-### Returning licenses
-
-- (RO:TPOC ) Return one or more allocated licenses.
-- (SP:SYS  ) Marked as returned.
-- (SP:SYS  ) Audit licenses.
-
-### Lease term ends
-- (SYS     ) On any request, check if the requesting Org has any outstanding licenses, prevent chiancode invocation until expired licenses are returned.
-- (SYS     ) Advise deadline to renew or release. [*Notify:TPOC&SA*]
-- NORMAL COURSE (Uninstall): 
-    - (SA  ) Uninstall software.
-    - (SYS ) Somehow the SWID tag is removed?
-    - (TPOC) Invalidate SWID tag? (Uninstalled) [*Record*]
-- ALT COURSE (Extend): 
-    - (TPOC) Request Extension.
-    - (ACQ ) Purchase order. [*Record*]
-    - (SYS ) New entry with updated license(s) expiration. [*Record*]
-- ALT COURSE (Revoke): 
-    - (SYS ) Revoke lease(s). [*Record*] [*Notify:TPOC*]
-    - (F   ) Initiate ATO vote. (To remove from federation, in instance of bad faith)
-
-### Obtain Licenses:
+- (SP:SO) Add an asset with available licenses and end date. [asset:AddAsset]
 
 ```mermaid
 sequenceDiagram
-    participant FED-ON
-    participant Req-ORG    
-    participant SP
+  actor SP SO
+  actor SP ACQ
+  participant SP IPDC
+  actor RO TPOC
+  actor RO ACQ
+  participant RO IPDC
 
-    actor TPOC
-    actor ACQ
-    actor SA
-    actor SO
-    participant BC-SYS
+SP SO-)SP IPDC: asset:AddAsset
+```
+### Obtaining licenses
 
-    Req-ORG-)SO: Add ACQ user
-    Req-ORG->>ACQ: Submit request to access catalog
+#### Order initiation
+- (RO:TPOC) Request a quote for an asset with number of licenses and duration. [order:GetQuote]
+- (SP:ACQ) Send quote price based on existing quote request. [order:SendQuote]
+- (RO:TPOC) Initiate a purchase order based on existing quote. [order:InitiateOrder]
+- (RO:ACQ) Approve or Deny initiated order. [order:ApproveOrder | order:DenyOrder]
 
-    BC-SYS->>BC-SYS: Conducts ATO Approval
-    BC-SYS->>BC-SYS: Allows/Denies Access
-    BC-SYS->>Req-ORG: Notifies of Decision A/D
+```mermaid
+sequenceDiagram
+actor SP SO
+actor SP ACQ
+participant SP IPDC
+actor RO TPOC
+actor RO ACQ
+participant RO IPDC
 
-    Req-ORG->>ACQ: Enter TPOC information.
-    Req-ORG->>TPOC: Search for and select software to lease.
-    Req-ORG->>TPOC: Initiate request for license. 
-    BC-SYS->>BC-SYS: Record,Notify
-    BC-SYS->>ACQ: Notify
-    Req-ORG->>ACQ: Approve lease, purchase order.
-    BC-SYS->>BC-SYS: Record
-    BC-SYS->>TPOC: Notify 
-    BC-SYS->>BC-SYS: Allocate the license(s) once funds received.
-    BC-SYS->>TPOC: Notify
-    BC-SYS->>SA: Notify
+RO TPOC-)SP IPDC: order:GetQuote
+SP ACQ-)SP IPDC: order:SendQuote
+RO TPOC-)SP IPDC: order:InitiateOrder
+RO ACQ-)SP IPDC: order:ApproveOrder | order:DenyOrder
+```
+
+#### License Allocation
+- (SP:ACQ) Identify the licenses that are available to be allocated to the RO. [order:GetLicensesToAllocateForOrder]
+- (SP:ACQ) Allocate the licenses returned in the previous step in the SP IPDC. [order:AllocateLicenses]
+- (SP:ACQ) Send the allocated licenses to the RO [order:SendLicenses]
+
+```mermaid
+sequenceDiagram
+actor SP SO
+actor SP ACQ
+participant SP IPDC
+actor RO TPOC
+actor RO ACQ
+participant RO IPDC
+
+SP ACQ-)SP IPDC: order:GetLicensesToAllocateForOrder
+SP ACQ-)SP IPDC: order:AllocateLicenses
+SP ACQ-)RO IPDC: order:SendLicenses
+```
+### Using licenses
+
+- (RO:ACQ|TPOC) Get allocated licenses that are available and not associated with a SWID tag. [order:GetAvailableLicenses]
+- (RO) Install application and Primary SWID tag generated.
+- (RO:TPOC ) Enter SWID tag. [swid:ReportSWID]
+
+```mermaid
+sequenceDiagram
+actor SP SO
+actor SP ACQ
+participant SP IPDC
+actor RO TPOC
+actor RO ACQ
+participant RO IPDC
+
+RO TPOC-)RO IPDC: order:GetAvailableLicenses
+RO TPOC-)RO IPDC: order:ReportSWID
+```
+
+### Returning licenses
+
+- (RO:TPOC) Initiate a return of one or more licenses associated with an order. [order.InitiateReturn]
+- (SP:ACQ) Get the licenses RO wants to return. [order:GetInitiatedReturnForOrder]
+- (SP:ACQ) Deallocate the licenses from the RO IPDC. [order:DeallocateLicensesFromAccount]
+- (SP:ACQ) Deallocate the licenses from the SP IPDC. [order:DeallocateLicensesFromSP]
+
+```mermaid
+sequenceDiagram
+actor SP SO
+actor SP ACQ
+participant SP IPDC
+actor RO TPOC
+actor RO ACQ
+participant RO IPDC
+
+RO TPOC-)SP IPDC: order:InitiateReturn
+SP ACQ-)SP IPDC: order:GetInitiatedReturnForOrder
+SP ACQ-)RO IPDC: order:DeallocateLicensesFromAccount
+SP ACQ-)SP IPDC: order:DeallocateLicensesFromSP
 ```
