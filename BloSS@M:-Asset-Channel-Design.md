@@ -12,7 +12,7 @@ For each step:
 ## Organizational Terms
 
 1. Requesting Organization (RO) - Needs to manage license(s)
-2. Service Provider (SP) - Agency that purchased the leased licenses
+2. Service Provider (SP) - Agency that purchased, manages, and distributes access to the leased licenses
 3. Implicit Private Data Collection (IPDC) - The private data collection each organization has by default
 
 ## Actors for Organizations
