@@ -6,25 +6,30 @@ Before ATO can be demonstrated fully:
 
 - BloSS@M fully deployed
     - BloSS@M IaC deployment documented and reproducible (Nikita/Dmitry, est. 1-2 workdays)
-        - Create page on Wiki
-        - Currently running into issue (Dmitry)
+        - Create page on Wiki (Dmitry)                                                      [x] (100% Done)
+        - Currently running into issue (Dmitry)                                             [x] (100% Done)
     - BloSS@M dashboard + lambda adapted to handle multiple chaincodes/channels (Selena/Nikita, est. 1 workday)
-        - Very easy change
-        - Selena drives, Nikita offers support
+        - Very easy change Selena drives, Nikita offers support                             [x] (100% Done)
+        - Testing of the changes post-deployment                                            [ ] (50% Done)
     - BloSS@M chaincode rewrite (Josh)
-        - ATO chaincode implementation has been completed, main BloSS@M chaincode needs to be reimplemented in Java to match NGAC features
-    - BloSS@M chaincode deployed (All hands + DHS, est. 2-3 workdays)
+        - ATO chaincode implementation has been completed,                                  [x] (99% Done 1% - BugFixes)
+        - Main BloSS@M chaincode needs to be reimplemented in Java to match NGAC features   [ ] (66% Done)
+    - BloSS@M chaincode deployed (All hands + DHS, est. 2-3 workdays) 
+  
 - BloSS@M ATO Automation
     - Flesh out ATO process document
     - To be completed by both DHS and NIST:
-        - Control set in OSCAL
-        - SSP in OSCAL
-        - AP/AR/POAM reported in OSCAL (can be scripted on our side?)
+        - Control set determination in OSCAL   (Selena, Ned, Dmitry, Michaela)              [ ] (60% Done)               
+        - SSP OSCAL implementation                                                          [ ] (10% Done)                   
+        - SSP Controls classification                                                       [ ] (10% Done)                   
+        - Automation-capable controls implementation scripting                              [ ] (0% Done)                   
+        - AP/AR/POAM reported in OSCAL (can be scripted on both sides?)                     [ ] (0% Done)
 
 - Stretch BloSS@M goals (Nice-to-have):
-    - Chaincode identity management lambda + dashboard (Dmitry/Selena)
-    - Simplify making and generating identities.
-    - Automating the at-deployment and post-deployment chaincode configuration
+    - Chaincode identity management lambda + dashboard (Dmitry/Selena)                      [ ] (0% Done)
+    - Simplify making and generating identities.                                            [ ] (0% Done)
+    - Automating the at-deployment and post-deployment chaincode configuration              [ ] (0% Done)
+  
 - BloSS@M Blockchain Localized testing [optional goal: Improve model stability]
     - Configure docker/rancher container with Fabric 2.2 (All local to developer's machine)
     - Connect the Blockchain API to the container
