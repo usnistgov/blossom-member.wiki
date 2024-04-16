@@ -13,14 +13,14 @@ Before ATO can be demonstrated fully:
         - [ ] (50% Done) Testing of the changes post-deployment                                            
     - BloSS@M chaincode rewrite (Josh)
         - [x] (99% Done 1% - BugFixes) ATO chaincode implementation has been completed,                                  
-        - [ ] (66% Done) Main BloSS@M chaincode needs to be reimplemented in Java to match NGAC features   
+        - [ ] (99% Done - Josh) Main BloSS@M chaincode needs to be reimplemented in Java to match NGAC features   
     - BloSS@M chaincode deployed (All hands + DHS, est. 2-3 workdays) 
   
 - BloSS@M ATO Automation
     - Flesh out ATO process document
     - To be completed by both DHS and NIST:
         - [ ] (60% Done) Control set determination in OSCAL   (Selena, Ned, Dmitry, Michaela)          
-        - [ ] (10% Done) SSP OSCAL implementation                                                          
+        - [ ] (30% Done DHS James) (20% Done NIST) SSP OSCAL implementation                                                          
         - [ ] (10% Done) SSP Controls classification                                                       
         - [ ] (0% Done)  Automation-capable controls implementation scripting                             
         - [ ] (0% Done) AP/AR/POAM reported in OSCAL (can be scripted on both sides?)        
