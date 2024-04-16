@@ -19,24 +19,24 @@ For each step:
 
 1. Acquisition Officer (ACQ) 
 2. Technical Point of Contact (TPOC)
-3. System Owner (SO)
+3. License Owner (LO)
 
 ## Steps 
 - (ORG:ROLE) Action [Function]
 
 ### Setting up Licenses
-- (SP:SO) Add an asset with available licenses and end date. [asset:AddAsset]
+- (SP:LO) Add an asset with available licenses and end date. [asset:AddAsset]
 
 ```mermaid
 sequenceDiagram
-  actor SP SO
+  actor SP LO
   actor SP ACQ
   participant SP IPDC
   actor RO TPOC
   actor RO ACQ
   participant RO IPDC
 
-SP SO-)SP IPDC: asset:AddAsset
+SP LO-)SP IPDC: asset:AddAsset
 ```
 ### Obtaining licenses
 
@@ -48,7 +48,7 @@ SP SO-)SP IPDC: asset:AddAsset
 
 ```mermaid
 sequenceDiagram
-actor SP SO
+actor SP LO
 actor SP ACQ
 participant SP IPDC
 actor RO TPOC
@@ -68,7 +68,7 @@ RO ACQ-)SP IPDC: order:ApproveOrder | order:DenyOrder
 
 ```mermaid
 sequenceDiagram
-actor SP SO
+actor SP LO
 actor SP ACQ
 participant SP IPDC
 actor RO TPOC
@@ -87,7 +87,7 @@ SP ACQ-)RO IPDC: order:SendLicenses
 
 ```mermaid
 sequenceDiagram
-actor SP SO
+actor SP LO
 actor SP ACQ
 participant SP IPDC
 actor RO TPOC
@@ -107,7 +107,7 @@ RO TPOC-)RO IPDC: order:ReportSWID
 
 ```mermaid
 sequenceDiagram
-actor SP SO
+actor SP LO
 actor SP ACQ
 participant SP IPDC
 actor RO TPOC
