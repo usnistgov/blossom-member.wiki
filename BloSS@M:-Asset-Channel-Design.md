@@ -17,9 +17,9 @@ For each step:
 
 ## Actors for Organizations
 
-1. Acquisition Officer (ACQ) 
-2. Technical Point of Contact (TPOC)
-3. License Owner (LO)
+1. Acquisition Officer (ACQ) - Both RO and SP have an ACQ. SP ACQ is manages orders for licenses. RO ACQ approves/denies orders for their org.
+2. Technical Point of Contact (TPOC) - Only RO has a TPOC. RO TPOC is responsible for creating license orders, returning licenses, and reporting SWIDs.
+3. License Owner (LO) - Only the SP has a LO. SP LO owns the licenses and makes them available for leasing by ROs.
 
 ## Steps 
 - (ORG:ROLE) Action [Function]
