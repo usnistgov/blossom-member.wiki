@@ -63,6 +63,4 @@ sequenceDiagram
   System Administrator-->>-System Owner: Account Removed [GH:Action]!
 ```
 
-## The User Modify Workflow
 
-## The User Modify Workflow
