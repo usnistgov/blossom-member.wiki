@@ -5,7 +5,8 @@
 
 sequenceDiagram
   System Owner -->> Account Manager: Approves Account Creation [Email]
-
+  System Owner -->> ISO: Notified [GH:Action/ Email]
+  ISO -->> SSP: Updated [GH:Action]
 ```
 
 
@@ -19,6 +20,7 @@ sequenceDiagram
   System Owner-->>+System Administrator: Create New User Account [GH:Action]
   System Administrator-->>+User: Account Created [eMail: User Notification]!
   System Administrator-->>-System Owner: Account Created [GH:Action]!
+  System Administrator -->> SSP:[GH:Action Update User]
 ```
 
 ## AC-2.f Enable User Account Workflow
