@@ -5,8 +5,8 @@
 
 sequenceDiagram
   System Owner -->> Account Manager: Approves Account Creation [Email]
-  System Owner -->> ISO: Notified [GH:Action/ Email]
-  ISO -->> SSP: Updated [GH:Action]
+  System Owner -->> ISSO: Notified [GH:Action/ Email]
+  ISSO -->> SSP: Updated [GH:Action]
 ```
 
 
