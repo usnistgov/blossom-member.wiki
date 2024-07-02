@@ -1,5 +1,8 @@
 # Authorization Chaincode Functions
 
+## Overview
+Blossom Smart Contracts information is available in the [README](<https://raw.githubusercontent.com/usnistgov/blossom-nist-member/main/chaincode/README.md>) file.
+
 ## Invocation
 Java chaincode requires you to specify the chaincode name, contract name, and function name in order to invoke or query.
 
