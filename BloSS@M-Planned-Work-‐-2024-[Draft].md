@@ -58,7 +58,7 @@ dateFormat  YYYY-MM-DD
 title BloSS@M 2024 Preliminary Plans
 
 section UI/UX Interfaces
-    Design Admin-Dash UI/UX         :done           uix1,    2024-05-01, 2024-06-18 
+    Design Admin-Dash UI/UX         :done           uix1,    2024-07-01, 2024-08-18 
     Develop Admin-Dash UI/UX        :active         uix21,   2024-08-01, 2024-09-20 
     Develop GitHub UI/UX            :active         uix21,   2024-08-12, 2024-09-18 
     Multi-Channel Dashboard         :crit :active   uix3,    after uix1, 2w
@@ -67,8 +67,8 @@ section Lambda Interfaces
     Extend Admin-UI Lambda          :active         li1,     2024-08-26, 2w
     Extend API Dash Lambda          :done           li2,     2024-08-19, 2w
     Plugin Business Dash            :active         li1,     after data1, 2w
-    Develop S3 Trigger Lambda       :active         devS3,   2024-08-26, 2w
-    Develop Triggered Logic         :active         devEC2,  after uix2, 2w
+    Develop S3 Trigger Lambda       :active         devS3,   2024-06-10, 12w
+    Develop Triggered Logic         :active         devEC2,  2024-06-10, 14w
 
 section Business-Data Model
     Add Business Data               :ongoing        data1,   2024-09-03, 1w
@@ -86,7 +86,7 @@ section Technical Documentation
 section General Documentation
     BloSS@M Project WiKi            :done           gd0,    2024-03-18, 1w
     2023 Deployment Notes           :done           gd1,    2024-04-06, 1w
-    ATO Automation Documentation    :active         ato1,   2024-07-26, 6w
+    ATO Automation Documentation    :active         ato1,   2024-06-24, 10w
 
 
 
