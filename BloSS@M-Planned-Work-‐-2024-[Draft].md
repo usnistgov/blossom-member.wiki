@@ -41,7 +41,7 @@ Before ATO can be demonstrated fully:
     'theme': 'base',
     'themeVariables': {
       'primaryColor': '#230f23',
-      'primaryTextColor': 'yellow',
+      'primaryTextColor': 'grey',
 
       'primaryBorderColor': '#0f090f',
       'lineColor': 'green',
