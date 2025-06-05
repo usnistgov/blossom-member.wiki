@@ -113,3 +113,60 @@ _________________________________________________________________
 <Chief Privacy Officer First Name Initial Last Name> 
 Chief Privacy Officer for <Organization Name>
 ```
+
+## ATO Chaincode Workflows
+* Any reference to All AOs refers to AOs of AUTHORIZED Orgs only.
+
+### Bootstrapping
+```mermaid
+sequenceDiagram
+  actor SP AO
+  participant Blossom Chaincode
+
+  SP AO-)Blossom Chaincode: bootstrap:Bootstrap
+  SP AO-)Blossom Chaincode: mou:UpdateMOU
+```
+
+### Joining
+```mermaid
+sequenceDiagram
+  actor RO AO
+  participant Blossom Chaincode
+
+  RO AO-)Blossom Chaincode: mou:GetMOU
+  RO AO-)Blossom Chaincode: mou:SignMOU
+
+  Note over RO AO, Blossom Chiancode: Vote Process
+
+  RO AO-)Blossom Chaincode: mou:Join
+
+```
+
+### ATO Process
+```mermaid
+sequenceDiagram
+  actor RO AO
+  participant Blossom Chaincode
+  actor All AOs
+  
+  RO AO-)Blossom Chaincode: ato:CreateATO
+  All AOs-)Blossom Chaincode: ato:SubmitFeedback
+  RO AO-)Blossom Chaincode: ato:UpdateATO
+
+```
+
+### Voting Process
+```mermaid
+sequenceDiagram
+  actor RO AO
+  participant Blossom Chaincode
+  actor All AOs
+  actor SP AO
+  actor Vote Initiator or SP AO
+
+  All AOs-)Blossom Chaincode: vote:InitiateVote
+  RO AO-)Blossom Chaincode: vote:InitiateVote
+  All AOs-)Blossom Chaincode: vote:GetOngoingVote
+  All AOs-)Blossom Chaincode: vote:Vote
+  Vote Initiator or SP AO-)Blossom Chaincode: vote:CertifyOngoingVote
+```
