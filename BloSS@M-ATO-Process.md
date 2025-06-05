@@ -115,7 +115,9 @@ Chief Privacy Officer for <Organization Name>
 ```
 
 ## ATO Chaincode Workflows
-* Any reference to All AOs refers to AOs of AUTHORIZED Orgs only.
+* Any reference to All AOs refers to AOs of AUTHORIZED organizations only.
+* SP = Service Provider
+* RO = Requesting Organization
 
 ### Bootstrapping
 ```mermaid
